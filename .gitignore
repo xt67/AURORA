@@ -71,3 +71,5 @@ data/splits.json
 SETUP_CUDA_ENV.md
 configs/test_checkpoint.yaml
 scripts/run_baseline.py
+
+!paper/publication_v2/AURORA_Research_Manuscript_Rayan_Rahman.docx

@@ -1,6 +1,6 @@
 # AURORA project status
 
-Updated 20 November 2026. Default branch: `master`. Repository: https://github.com/xt67/AURORA.
+Updated 5 December 2026. Default branch: `master`. Repository: https://github.com/xt67/AURORA.
 
 ## Completed
 
@@ -16,6 +16,8 @@ Updated 20 November 2026. Default branch: `master`. Repository: https://github.c
 - Recomputed all validation thresholds and test metrics, verified checkpoint selection and confirmed zero generator/holdout overlap. All 800 originals and 11 protected metadata/history artifacts still match their pre-run hashes.
 - Completed 1000-replicate uncertainty analysis, per-seed/cohort/calibration reporting and matched D–A/D–B contrasts. Prepared the [new measured-results manuscript](paper/publication_v2/manuscript.pdf) and editable Word copy; the prior feasibility manuscript remains historical.
 
+- Reconstructed all 206 pair identities and distances from the original PNGs and matched all 590 frozen split rows.
+
 ## Evidence boundary
 
 The experiment grid completed, but the generator did not produce convincing radiographs in inspected fixed-order grids: all nine fits showed repetitive noise-like patterns. The classification comparisons describe this failed-synthesis implementation, not successful disease-preserving augmentation. The historical v1 approval gate remains unchanged. Dataset selection is image-level; patient identifiers are unavailable.
@@ -26,8 +28,7 @@ Recorded focused feasibility tests: 39 passed (11 November 2026). These software
 
 1. Obtain faculty/scientific review of the measured results and manuscript. Computational verification and manuscript preparation are complete; this is not paper acceptance or clinical validation.
 2. If the intended product must generate convincing radiographs, repair and separately evaluate the generator. That product objective remains unmet. Do not repeatedly tune against the now-exposed test set.
-3. Recover the original candidate-screening implementation/thresholds if available; its frozen pair index and deterministic exclusion rule are preserved, but end-to-end screening reproducibility remains limited.
-4. Obtain faculty/venue review and applicable data-use/ethics determinations. The author confirmed corresponding email, no funding and no competing interests; no institutional approval is invented.
-5. Configure public hosting only if required. No public deployment is claimed.
+3. Obtain faculty/venue review and applicable data-use/ethics determinations. The author confirmed corresponding email, no funding and no competing interests; no institutional approval is invented.
+4. Configure public hosting only if required. No public deployment is claimed.
 
 Original data, historical protocols and prior experiment artifacts remain unchanged. Earlier preparation-stage instructions are historical; the current record above includes the subsequently approved feasibility execution.

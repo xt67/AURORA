@@ -34,7 +34,7 @@ The study retained 590 of 800 NLM images by excluding all 210 images involved in
 
 Each pretrained ResNet-18 received 1000 updates. Validation selected checkpoints and thresholds; testing occurred after all 36 fits. GANs received only selected real TB training tensors. Original hashes are unchanged. The grid used commit `c915a7b` and the [v2.1 numerical correction](docs/PUBLICATION_V2_1.md) to the [execution design](docs/PUBLICATION_V2.md). The initial AMP-overflow failure is preserved and disclosed.
 
-The initial candidate-screening implementation and thresholds have not been fully recovered. Source-level manifests, images and weights remain local, so public aggregates alone cannot recreate the selected population. Dataset/model redistribution rights are separate from the software license.
+The [screen reconstruction](scripts/reconstruct_publication_screen.py) recovers every flagged pair and split assignment from separately acquired originals. The historical author's threshold rationale remains unknown. Source images, manifests and weights remain local. Dataset/model redistribution rights are separate from the software license.
 
 ## Run locally
 
